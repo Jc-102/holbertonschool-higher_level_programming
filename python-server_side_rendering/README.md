@@ -1,0 +1,1 @@
+Directory about server side rendering
